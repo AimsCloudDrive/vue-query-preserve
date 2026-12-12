@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/package",
   "name": "@msom/types-vue2",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Vue 2 插件类型定义",
   "main": "./dist/index.js",
   "module": "./dist/index.js",
